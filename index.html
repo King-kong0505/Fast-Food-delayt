@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Delight</title>
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">FastFood<span>shox</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#feedback">Customer Feedback</a></li>
+                <li><a href="#contact">Biz bilan bog'laning</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content" data-aos="fade-up">
+            <h1> FastFood Delight Shox ga xush kelib siz!!!</h1>
+            <p>Eng yaxshi Fast Food bizda.</p>
+        </div>
+        <div class="moving-images">
+            <img src="./hotpng.com-4-400x500.png" alt="Fries" class="float2">
+            <img src="./hotpng.com-4-400x500.png" alt="Burger" class="float1">
+        
+        </div>
+    </header>
+
+    <!-- Menu Cards -->
+<section id="menu" class="cards-section container" data-aos="fade-up">
+    <h2>Bizning Menu</h2>
+    <div class="cards">
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">
+            <img src="./504f7140ea52e113827404265b7be760.jpeg">
+            <h3>Klassik Burger</h3>
+            <p>Shiravor mol go‘shti kotletasi, yangi salat bargi, pomidor va bizning maxsus sousimiz bilan.</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <img src="./chiken.jpeg">
+            <h3>Tovuq Roll</h3>
+            <p>Qarsildoq tovuq bo‘laklari, cheddar pishlog‘i va ranch sousi yumshoq lavash ichida.</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="300">
+            <img src="./piza.webp" alt="Veggie Delight">
+            <h3>Klassik Pitsa</h3>
+            <p>Qovurilgan sabzavotlar, avokado va xumus pita nonida.</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="400">
+            <img src="./fries.webp" alt="Cheesy Fries">
+            <h3>Pishloqli Kartoshka</h3>
+            <p>Qarsildoq kartoshka ustiga eritilgan cheddar pishlog‘i va bekon bo‘lakchalari.</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Us -->
+<section id="about" class="about container" data-aos="fade-right">
+    <h2>Biz haqimizda</h2>
+    <p>
+        FastFood Delight’da biz eng yaxshi fastfud tajribasini taqdim etishga ishonamiz. Yangi masalliqlar,
+        zamonaviy ta’mlar va yuqori darajadagi xizmatni uyg‘unlashtiramiz. Bizning maqsadimiz – har bir
+        taomni haqiqiy zavqqa aylantirish!
+    </p>
+</section>
+
+<!-- Mijozlar fikri -->
+<section id="feedback" class="feedback container" data-aos="fade-left">
+    <h2>Mijozlar fikri</h2>
+    <div class="feedback-list">
+        <div class="feedback-item" data-aos="flip-up">
+            <p>"Klassik burger juda yoqadi! Shahar bo‘yicha eng zo‘ri."</p>
+            <h4>- Alex J.</h4>
+        </div>
+        <div class="feedback-item" data-aos="flip-up" data-aos-delay="150">
+            <p>"Xizmat tez, ovqat juda mazali. Tavsiya qilaman!"</p>
+            <h4>- Maria S.</h4>
+        </div>
+        <div class="feedback-item" data-aos="flip-up" data-aos-delay="300">
+            <p>"Vegetarian roll mening sevimlim. Juda yangi va mazali."</p>
+            <h4>- Kevin L.</h4>
+        </div>
+    </div>
+</section>
+
+<!-- Biz bilan bog‘lanish -->
+<section id="contact" class="contact container" data-aos="fade-up">
+    <h2>Biz bilan bog‘laning</h2>
+    <form action="#" class="contact-form">
+        <input type="text" placeholder="Ismingiz" required>
+        <input type="email" placeholder="Email manzilingiz" required>
+        <textarea rows="5" placeholder="Xabaringiz" required></textarea>
+        <button type="submit">Xabarni yuborish</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 FastFood Delight. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+</body>
+
+</html>
